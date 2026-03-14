@@ -1,0 +1,1 @@
+from .colas_vechiculo import ColasVehiculo
